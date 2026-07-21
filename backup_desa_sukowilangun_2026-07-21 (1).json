@@ -1,0 +1,349 @@
+{
+  "hero": {
+    "badge": "Pemerintah Kabupaten Malang",
+    "title": "Selamat Datang di Desa Sukowilangun",
+    "subtitle": "Membangun kemandirian desa melalui inovasi pertanian berkelanjutan and pemberdayaan ekonomi kreatif masyarakat demi kesejahteraan bersama.",
+    "image": "/uploads/300834223_150705767593689_2763255517981399733_n_1783479350861.jpg",
+    "logo": "/uploads/GKV287_Kabupaten_Malang-logobase.net_1783479357458.png"
+  },
+  "stats": {
+    "penduduk": "3.500+",
+    "luas_wilayah": "1.200 Ha",
+    "umkm": "15+",
+    "dusun": "4 Wilayah",
+    "rw": "8 Unit",
+    "rt": "24 Unit"
+  },
+  "content": {
+    "visi": "Terwujudnya Desa Sukowilangun sebagai Pusat Agribisnis yang Mandiri, Sejahtera, dan Berakhlak Mulia Berbasis Pemberdayaan Masyarakat.",
+    "misi": [
+      "Meningkatkan kualitas SDM melalui pendidikan dan kesehatan.",
+      "Optimalisasi infrastruktur penunjang ekonomi pertanian.",
+      "Transparansi dan digitalisasi pelayanan publik.",
+      "Pengembangan UMKM dan hilirisasi produk lokal."
+    ],
+    "sejarah": "Sejarah dan Profil Desa \n\nDi titik pertemuan antara Kabupaten Malang dan Blitar, tepatnya di Kecamatan Kalipare, terhampar sebuah desa yang tumbuh berdampingan dengan dua ikon alam besar  Sungai Brantas yang mengalir tenang dan Bendungan Sutami yang menjulang gagah. Desa itu bernama Sukowilangun, sebuah nama yang bukan sekadar identitas administratif, melainkan cerminan filosofi hidup masyarakatnya.\n\nNama Sukowilangun sendiri lahir dari perjalanan panjang penggabungan beberapa wilayah pemukiman kecil yang perlahan tumbuh dan berkembang menjadi satu kesatuan desa yang ramai sejalan dengan makna wilangun yang berarti kawasan, dan suko yang berarti kesenangan. Filosofi ini seolah menubuatkan apa yang terjadi kemudian: dari empat dusun yang berdiri sendiri-sendiri  Kampung Baru, Tawang, Kopral, dan Sukorejo  tumbuh sebuah desa yang hidup dengan warna dan cerita masing-masing, namun tetap terikat dalam satu identitas bersama.\n\nKehidupan warga Sukowilangun sangat lekat dengan alam sekitarnya. Kedekatan dengan Sungai Brantas menjadikan sektor pertanian dan perikanan darat sebagai tumpuan ekonomi utama masyarakat, sebuah pola hidup yang diwariskan turun-temurun dan terus lestari hingga kini. Denyut ekonomi lokal desa ini pun berpusat di sebuah pasar yang cukup unik namanya  Pasar Peteng, yang terletak di Dusun Kampung Baru, menjadi tempat warga bertukar hasil bumi dan memenuhi kebutuhan sehari-hari.\n\nNamun, ada satu babak sejarah yang membuat nama Sukowilangun tercatat jauh melampaui batas desanya sendiri. Pada tahun 1978, Bumi Perkemahan Karangkates yang berada di Dusun Tawang dipercaya menjadi tuan rumah Jambore Nasional Pramuka sebuah momen besar yang mempertemukan ribuan pelajar dari seluruh penjuru Indonesia dalam satu perkemahan akbar. Momentum ini bukan hanya menjadi kebanggaan bagi warga Sukowilangun, tetapi juga menorehkan nama desa ini dalam catatan sejarah kepramukaan nasional bukti bahwa dari sebuah desa kecil di tepi Brantas, lahir kisah yang menginspirasi anak bangsa dari berbagai daerah.\n\nHingga kini, Sukowilangun tetap berdiri sebagai desa yang menjaga harmoni antara sejarah, alam, dan kehidupan masyarakatnya sebuah kawasan yang benar-benar hidup sesuai dengan makna namanya: kawasan yang menyenangkan.",
+    "image": "/uploads/GKV287_Kabupaten_Malang-logobase.net_1783479372958.png"
+  },
+  "kontak": {
+    "alamat": "Jl. Raya Sukowilangun No. 12, Kec. Kalipare, Kab. Malang, Jawa Timur",
+    "email": "info@sukowilangun.desa.id",
+    "telepon": "(0341) 5678-XXX"
+  },
+  "struktur": [
+    {
+      "id": "s-1",
+      "jabatan": "Kepala Desa",
+      "nama": "Drs.slimuryanto",
+      "level": 1,
+      "image": "/uploads/WIN_20251128_09_04_07_Pro_1784564937918.jpg"
+    },
+    {
+      "id": "s-2",
+      "jabatan": "Sekretaris Desa",
+      "nama": "Siti Khoiriyah",
+      "level": 2,
+      "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=300&auto=format&fit=crop"
+    },
+    {
+      "id": "s-3",
+      "jabatan": "Bendahara / Kaur Keuangan",
+      "nama": "Rokib",
+      "level": 3,
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=300&auto=format&fit=crop"
+    },
+    {
+      "id": "s-4",
+      "jabatan": "Kaur Umum",
+      "nama": "Andika .jz",
+      "level": 3,
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=300&auto=format&fit=crop"
+    },
+    {
+      "id": "s-5",
+      "jabatan": "kaur Perencanaan",
+      "nama": "Anwar .s",
+      "level": 3,
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=300&auto=format&fit=crop"
+    },
+    {
+      "id": "s-6",
+      "jabatan": "staff",
+      "nama": "Betty.y",
+      "level": 3,
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=300&auto=format&fit=crop"
+    },
+    {
+      "id": "s-1783488859293",
+      "jabatan": "Ketua BPD",
+      "nama": "Utomo Heri.c",
+      "level": 3,
+      "image": ""
+    },
+    {
+      "id": "s-1783488898527",
+      "jabatan": "Kepala Seksi Pemerintahan",
+      "nama": "Sudarsono",
+      "level": 3,
+      "image": ""
+    },
+    {
+      "id": "s-1783488932813",
+      "jabatan": "Kepala Seksi Kesejahteraan",
+      "nama": "Pitoyo",
+      "level": 3,
+      "image": ""
+    },
+    {
+      "id": "s-1783488959736",
+      "jabatan": "Kepala Seksi Pelayanan",
+      "nama": "Ahmad Suyuti",
+      "level": 3,
+      "image": ""
+    },
+    {
+      "id": "s-1783488989895",
+      "jabatan": "Kepala dusun Sukorejo",
+      "nama": "Didik Efendi",
+      "level": 3,
+      "image": ""
+    },
+    {
+      "id": "s-1783489019659",
+      "jabatan": "Kepala dusun Kampaung Baru",
+      "nama": "Hermawan",
+      "level": 3,
+      "image": ""
+    },
+    {
+      "id": "s-1783489046072",
+      "jabatan": "Kepala dusun Kopral",
+      "nama": "Homsi",
+      "level": 3,
+      "image": ""
+    },
+    {
+      "id": "s-1783489064417",
+      "jabatan": "Kepala dusun Kopral",
+      "nama": "Kamdani",
+      "level": 3,
+      "image": ""
+    }
+  ],
+  "dusuns": [
+    {
+      "id": "d-1",
+      "nama": "Dusun Kopral",
+      "kepala": "Kamdani",
+      "penduduk": "780 KK",
+      "rt": "RT 35 s/d RT 47",
+      "rw": "RW 07 & RW 08",
+      "deskripsi": "Namanya membawa aroma masa lalu yang kental. Di era penjajahan, dusun ini pernah menjadi tempat singgah dan beristirahat bagi para tentara kolonial dan dari jejak sejarah itulah nama \"Kopral\", pangkat militer yang melekat pada mereka, akhirnya diabadikan menjadi identitas dusun hingga hari ini.\n\nNamun jauh dari kesan militer yang gagah, kehidupan sehari-hari di Dusun Kopral justru bertumpu pada kelembutan tanah dan air. Hamparan kebun tebu menghijau menjadi salah satu sumber penghidupan utama, berdampingan dengan usaha perikanan dan lapak-lapak peternakan ayam yang tersebar di berbagai sudut dusun menjadikan Kopral sebagai kawasan yang mandiri dalam mengolah hasil bumi dan ternaknya sendiri.",
+      "mapsUrl": "Kopral, Sukowilangun, Kec. Kalipare, Kabupaten Malang, Jawa Timur 65166",
+      "phone": "+62 812-3456-7890",
+      "strukturImg": "https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?q=80&w=600&auto=format&fit=crop",
+      "struktur": [
+        {
+          "id": "ds-k-1",
+          "jabatan": "Kepala Dusun Kopral",
+          "nama": "Kamdani",
+          "level": 1,
+          "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": "d-2",
+      "nama": "Dusun Sukorejo",
+      "kepala": "Didik Efendi",
+      "penduduk": "337 KK",
+      "rt": "RT 01 s/d RT 10",
+      "rw": "RW 01 & RW 02",
+      "deskripsi": "Di balik nama resminya, Sukowilangun, tersimpan doa dan harapan dari para pendahulu. Suko berarti senang, Wilangun berarti wilayah sehingga bila digabungkan, namanya berarti \"kawasan yang menyenangkan\". Namun keseharian membuat warga lebih akrab menyapanya dengan sebutan lain: Rekesan, yang berakar dari kata rekso, menjaga. Julukan ini bukan tanpa alasan — sejak dulu, dusun ini dikenal sebagai titik temu, tempat berkumpul, dan persinggahan bagi masyarakat dari berbagai penjuru, seolah menjaga dan merawat setiap orang yang datang.\n\nJiwa saling menjaga itu masih hidup hingga kini, terjalin dalam setiap kegiatan warganya. Ada program rukun kematian yang dikelola bersama untuk meringankan beban duka lewat penggalangan dana pemakaman, ada semangat kebersamaan yang terus dirawat lewat kegiatan Sukorejo Bersatu, serta Forbanyan Ringin yang menjadi ruang kebersamaan warga. Tak berhenti di sana, denyut ekonomi kreatif pun ikut tumbuh melalui berbagai UMKM rintisan warga  menjadikan Sukorejo bukan sekadar kawasan yang menyenangkan, tapi juga kawasan yang hidup, produktif, dan penuh kepedulian",
+      "mapsUrl": "https://maps.google.com/maps?q=Sukorejo,%20Kalipare,%20Malang&t=&z=14&ie=UTF8&iwloc=&output=embed",
+      "phone": "+62 81252604664",
+      "strukturImg": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&auto=format&fit=crop",
+      "struktur": [
+        {
+          "id": "ds-s-1",
+          "jabatan": "Kepala Dusun Sukorejo",
+          "nama": "Didik efendi",
+          "level": 1,
+          "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=300&auto=format&fit=crop"
+        },
+        {
+          "id": "ds-s-2",
+          "jabatan": "Sekretaris Dusun",
+          "nama": "Hj. Beni Setiawan",
+          "level": 2,
+          "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=300&auto=format&fit=crop"
+        },
+        {
+          "id": "ds-s-3",
+          "jabatan": "Bendahara Dusun",
+          "nama": "Hadi",
+          "level": 3,
+          "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=300&auto=format&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": "d-3",
+      "nama": "Dusun Kampung Baru",
+      "kepala": "Hermawan",
+      "penduduk": "580 KK",
+      "rt": "RT 11 s/d RT21 ",
+      "rw": "RW 03 & RW 04",
+      "deskripsi": "Jauh sebelum menjadi permukiman seperti sekarang, kawasan ini hanyalah hamparan hutan yang berada di bawah naungan Perhutani, dikenal dengan nama Margasari. Penduduknya hidup berpencar mengikuti kontur hutan, hingga suatu masa datang kebijakan penataan wilayah yang mengumpulkan mereka menjadi satu komunitas dan memindahkannya ke lokasi yang lebih tertata. Dari proses itulah lahir sebuah nama yang sederhana namun sarat makna: Kampung Baru — penanda babak baru kehidupan warga yang sebelumnya tersebar di rimba.\n\nMeski masih muda usianya dibanding dusun-dusun tetangga, Kampung Baru tumbuh dengan denyut ekonomi yang tak bisa dipandang sebelah mata. Sembilan dari sepuluh warganya menggantungkan hidup dari bertani, walau tanah yang mereka garap bukan sepenuhnya milik sendiri, melainkan lahan Perhutani yang dipercayakan untuk dikelola. Di sisi lain, jiwa merantau juga mengalir kuat di sini tak sedikit perempuan dusun ini yang memilih mengadu nasib sebagai TKW, membawa pulang harapan baru bagi keluarga yang ditinggalkan.",
+      "mapsUrl": "Kp. Baru, Sukowilangun, Kec. Kalipare, Kabupaten Malang, Jawa Timur",
+      "phone": "+62 82143439808",
+      "strukturImg": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=600&auto=format&fit=crop",
+      "struktur": [
+        {
+          "id": "ds-w-1",
+          "jabatan": "Kepala Dusun Kampung Baru",
+          "nama": "Hermawan",
+          "level": 1,
+          "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=300&auto=format&fit=crop"
+        }
+      ]
+    },
+    {
+      "id": "d-4",
+      "nama": "Dusun Tawang",
+      "kepala": "Homsi",
+      "penduduk": "550 KK",
+      "rt": "RT 22 s/d RT 34",
+      "rw": "RW 05 & RW 6",
+      "deskripsi": "Ada langit dalam nama dusun ini. Tawang, dalam bahasa Jawa Kuno, berarti langit atau tempat tinggi yang lapang dan terbuka  sebuah nama yang bukan kebetulan. Para leluhur menjatuhkan pilihan pada kata ini karena letak dusun yang memang membentang di dataran tinggi, menghadap ke aliran Sungai Brantas yang sejak dulu menjadi urat nadi kehidupan masyarakat setempat.\n\nDari ketinggian itulah warga Tawang menggantungkan penghidupan mereka pada tiga sektor utama: perikanan, perkebunan tebu, dan pertambangan yang kini menjadi tumpuan mayoritas warga. Yang menarik, geliat pertambangan di dusun ini tak berhenti pada urusan ekonomi semata  ia merambah ke dunia pendidikan, di mana siswa-siswi SMK setempat berkesempatan terjun langsung merasakan dunia kerja lewat proyek pertambangan sebagai bagian dari pembelajaran mereka.",
+      "mapsUrl": "-8.1751637, 112.4398661",
+      "phone": "+62 81333222063",
+      "strukturImg": "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=600&auto=format&fit=crop",
+      "struktur": [
+        {
+          "id": "ds-su-1",
+          "jabatan": "Kepala Dusun Tawang",
+          "nama": "Homsi",
+          "level": 1,
+          "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=300&auto=format&fit=crop"
+        },
+        {
+          "id": "ds-su-3",
+          "jabatan": "Bendahara & Seketaris dusun",
+          "nama": "Mujito",
+          "level": 3,
+          "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300&auto=format&fit=crop"
+        }
+      ]
+    }
+  ],
+  "wisatas": [
+    {
+      "id": "w-1",
+      "nama": "SD N 1 Sukowilangun",
+      "deskripsi": "SD Negeri 1 memiliki ruang kelas yang cukup dan kondisi bangunan yang baik. Tersedia ruang guru dan kepala sekolah. Perpustakaan sederhana sudah ada. Halaman sekolah digunakan untuk upacara dan olahraga. Fasilitas sanitasi tersedia, namun perlu perawatan. Media pembelajaran masih terbatas",
+      "lokasi": "Dusun Kopral",
+      "image": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=600&auto=format&fit=crop",
+      "view360Url": "-8.1815719, 112.4577475",
+      "mapsUrl": "RF95+C6W SDN Sukowilangun 01, Kopral, Sukowilangun, Kec. Kalipare, Kabupaten Malang, Jawa Timur 65166",
+      "category": "olahraga"
+    },
+    {
+      "id": "w-2",
+      "nama": "Taman Bunga Wilangun Indah",
+      "deskripsi": "Taman asri buatan swadaya warga yang menampilkan bermacam rupa flora lokal, area bermain anak yang ramah, dan spot foto panorama pegunungan.",
+      "lokasi": "Dusun Wilangun",
+      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=600&auto=format&fit=crop",
+      "view360Url": "",
+      "mapsUrl": "https://maps.google.com/maps?q=Kalipare,%20Malang&t=&z=14&ie=UTF8&iwloc=&output=embed",
+      "category": "wisata"
+    },
+    {
+      "id": "w-3",
+      "nama": "Hutan Pinus Sumberrejo",
+      "deskripsi": "Area camping ground sejuk di bawah naungan pohon pinus alami yang menawarkan suasana hening untuk outbound, bersantai sekeluarga, dan terapi udara segar.",
+      "lokasi": "Dusun Sumberrejo",
+      "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=600&auto=format&fit=crop",
+      "view360Url": "",
+      "mapsUrl": "https://maps.google.com/maps?q=Sumberrejo,%20Kalipare,%20Malang&t=&z=14&ie=UTF8&iwloc=&output=embed",
+      "category": "wisata"
+    },
+    {
+      "id": "s-or-1",
+      "nama": "Lapangan Sepak Bola 'Guyub Rukun'",
+      "deskripsi": "Sarana olahraga utama warga Desa Sukowilangun berupa lapangan sepak bola dengan rumput hijau terawat, digunakan untuk turnamen antar dusun, latihan rutin klub pemuda desa, serta jogging track di pagi hari.",
+      "lokasi": "Dusun Krajan",
+      "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop",
+      "view360Url": "https://www.google.com/maps/embed?pb=!4v1625684347713!6m8!1sCAoSLEFGMVFpcE5VOW8xT0tUdkUzXzlySm1qWGZidTZvX1A4dWg2YzdqdkZ1eU05!2g-8.24354!3f282.47!4f-5.32!5f2",
+      "mapsUrl": "https://maps.google.com/maps?q=-8.2413,112.4411&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      "category": "olahraga"
+    },
+    {
+      "id": "s-or-2",
+      "nama": "GOR Bulutangkis Swadaya",
+      "deskripsi": "Gedung olahraga indoor dengan fasilitas lapangan bulutangkis terlindungi dari angin dan hujan. Menjadi pusat kebugaran warga dan ajang berlatih badminton setiap sore dan malam hari.",
+      "lokasi": "Dusun Krajan",
+      "image": "https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?q=80&w=600&auto=format&fit=crop",
+      "view360Url": "",
+      "mapsUrl": "https://maps.google.com/maps?q=-8.2415,112.4410&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      "category": "olahraga"
+    },
+    {
+      "id": "s-or-3",
+      "nama": "Lapangan Voli & Basket Dusun Wilangun",
+      "deskripsi": "Fasilitas olahraga outdoor serbaguna di Dusun Wilangun yang dilengkapi ring basket dan net voli standar nasional, ramai dimanfaatkan oleh anak muda untuk membina kesehatan fisik secara bersahaja.",
+      "lokasi": "Dusun Wilangun",
+      "image": "https://images.unsplash.com/photo-1544698310-74ea9d1c8258?q=80&w=600&auto=format&fit=crop",
+      "view360Url": "",
+      "mapsUrl": "https://maps.google.com/maps?q=Sukowilangun,%20Kalipare,%20Malang&t=&z=14&ie=UTF8&iwloc=&output=embed",
+      "category": "olahraga"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "title": "Melestarikan Warisan: Perayaan Sedekah Bumi Desa Sukowilangun",
+      "category": "Budaya & Tradisi",
+      "summary": "Warga desa berkumpul dalam rasa syukur atas hasil panen yang melimpah tahun ini melalui tradisi tahunan yang penuh makna...",
+      "content": "Melestarikan Warisan: Perayaan Sedekah Bumi Desa Sukowilangun.\n\nWarga Desa Sukowilangun dari berbagai dusun berkumpul dengan penuh rasa syukur atas karunia hasil panen yang melimpah tahun ini. Acara tahunan Bersih Desa atau Sedekah Bumi diselenggarakan secara guyub rukun terpusat di area Balai Desa dengan pementasan seni tradisional serta kenduri tumpeng agung.\n\nTradisi luhur ini tidak hanya berfungsi sebagai ungkapan rasa terima kasih rakyat kepada sang pencipta, namun juga sebagai pengikat tali silaturahmi antarwarga masyarakat desa agar terus solid, rukun, dan bergotong royong dalam membangun Desa Sukowilangun tercinta.",
+      "date": "24 Mei 2024",
+      "author": "Admin Desa",
+      "image": "https://images.unsplash.com/photo-1596436889106-be35e843f974?q=80&w=600&auto=format&fit=crop",
+      "featured": true
+    },
+    {
+      "id": "news-4",
+      "title": "Posyandu Balita dan Lansia Rutin Bulan Mei",
+      "category": "Kesehatan",
+      "summary": "Layanan kesehatan gratis posyandu balita dan pemeriksaan lansia kembali dilaksanakan di masing-masing dusun untuk memastikan kesehatan warga prima.",
+      "content": "Layanan kesehatan gratis melalui Posyandu Balita dan Posbindu Lansia rutin kembali dilaksanakan di balai RW masing-masing Dusun se-Desa Sukowilangun.\n\nProgram berkala ini diadakan khusus untuk pemantauan tumbuh kembang anak secara intensif, pemberian imunisasi rutin, pengukuran tinggi dan berat badan, serta cek tekanan darah dan penimbangan bagi lansia.\n\nPara kader kesehatan desa mengimbau seluruh keluarga yang memiliki balita dan lansia agar aktif datang setiap bulan guna memastikan status kesehatan prima dan pencegahan stunting sedari dini.",
+      "date": "18 Mei 2024",
+      "author": "Kader Sehat",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=300&auto=format&fit=crop",
+      "featured": false
+    },
+    {
+      "id": "news-2",
+      "title": "Perbaikan Irigasi Sawah Dusun Krajan Dimulai",
+      "category": "Pembangunan",
+      "summary": "Pemerintah Desa Sukowilangun memulai perbaikan saluran irigasi sawah sepanjang 500 meter di Dusun Krajan untuk mendukung produktivitas padi warga.",
+      "content": "Pemerintah Desa Sukowilangun telah memulai perbaikan infrastruktur saluran irigasi pertanian sepanjang 500 meter di Dusun Krajan.\n\nLangkah ini diambil guna mengantisipasi rembesan air dan memastikan pasokan air tersalurkan secara optimal dan adil pada seluruh petak sawah warga. Pembangunan ini dikerjakan secara gotong royong melalui program padat karya yang mengikutsertakan petani lokal.\n\nKepala Dusun Krajan menyampaikan rasa syukurnya karena perbaikan ini akan mendongkrak produktivitas padi serta ketahanan pangan warga setempat di masa panen mendatang.",
+      "date": "22 Mei 2024",
+      "author": "Admin Desa",
+      "image": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=600&auto=format&fit=crop",
+      "featured": false
+    },
+    {
+      "id": "news-3",
+      "title": "Pelatihan Pemasaran Digital bagi Pelaku UMKM Lokal",
+      "category": "Ekonomi",
+      "summary": "Dalam rangka mendongkrak omzet produk lokal, diselenggarakan pelatihan strategi pemasaran digital bagi 25 pelaku UMKM di Balai Desa.",
+      "content": "Guna memperluas jangkauan pasar dan mendongkrak omzet produk asli desa, diselenggarakan pelatihan strategi pemasaran digital di Balai Desa Sukowilangun.\n\nSebanyak 25 pelaku UMKM lokal yang memproduksi aneka olahan pangan, kerajinan bambu, dan batik lokal dibimbing secara langsung oleh praktisi digital marketing dalam membuat toko online, mengelola media sosial profesional, serta memaksimalkan foto produk.\n\nPemerintah Desa berharap inovasi digital ini dapat menaikkan taraf ekonomi pelaku UMKM Sukowilangun hingga dikenal luas secara nasional.",
+      "date": "20 Mei 2024",
+      "author": "Admin Desa",
+      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&auto=format&fit=crop",
+      "featured": false
+    }
+  ],
+  "feedback": []
+}
